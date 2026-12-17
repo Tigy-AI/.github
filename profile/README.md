@@ -17,6 +17,15 @@
 
 With [Tigy AI](https://tigyai.com/), you can give a voice agent instructions, connect it to your tools, and talk to it in your browser before it takes a real call.
 
+### [Voice agent templates](https://github.com/Tigy-AI/voice-agent-templates)
+
+Choose from 16 prompts for eight scenarios, including reception, scheduling, sales, and technical support. Each prompt includes a named persona, a sample conversation, and a seven-step call flow. Replace the bracketed details with your own and try a browser call.
+
+| Language | Browse prompts | Start with reception |
+| --- | --- | --- |
+| English | [All English prompts](https://github.com/Tigy-AI/voice-agent-templates/tree/main/en) | [Maya · Front desk](https://github.com/Tigy-AI/voice-agent-templates/blob/main/en/receptionist.txt) |
+| Português do Brasil | [Todos os prompts em português](https://github.com/Tigy-AI/voice-agent-templates/tree/main/pt-BR) | [Clara · Recepção](https://github.com/Tigy-AI/voice-agent-templates/blob/main/pt-BR/recepcao.txt) |
+
 ### Try an appointment change
 
 > **Caller** Can I move my Friday appointment to the afternoon?
