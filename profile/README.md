@@ -1,5 +1,7 @@
+<p align="center"><strong>English</strong> · <a href="https://github.com/Tigy-AI/.github/blob/main/profile/README.pt-BR.md">Português do Brasil</a></p>
+
 <p align="center">
-  <a href="https://tigyai.com/">
+  <a href="https://tigyai.com/en-US">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tigy-AI/.github/main/profile/tigy-logo-inverse.png">
       <img src="https://raw.githubusercontent.com/Tigy-AI/.github/main/profile/tigy-logo.png" alt="Tigy AI" width="210">
@@ -10,21 +12,18 @@
 <h2 align="center">Build voice agents for phone and web</h2>
 
 <p align="center">
-  <a href="https://tigyai.com/"><strong>Tigy AI</strong></a> ·
+  <a href="https://tigyai.com/en-US"><strong>Tigy AI</strong></a> ·
   <a href="https://tigyai.com/docs/getting-started/first-agent">Build your first agent</a> ·
-  <a href="https://tigyai.com/docs/pt/getting-started/first-agent">Guia em português</a>
+  <a href="https://github.com/Tigy-AI/voice-agent-templates">Voice agent templates</a>
 </p>
 
-With [Tigy AI](https://tigyai.com/), you can give a voice agent instructions, connect it to your tools, and talk to it in your browser before it takes a real call.
+With [Tigy AI](https://tigyai.com/en-US), you can give a voice agent instructions, connect it to your tools, and talk to it in your browser before it takes a real call.
 
-### [Voice agent templates](https://github.com/Tigy-AI/voice-agent-templates)
+### Start with a prompt
 
-Choose from 16 prompts for eight scenarios, including reception, scheduling, sales, and technical support. Each prompt includes a named persona, a sample conversation, and a seven-step call flow. Replace the bracketed details with your own and try a browser call.
+Browse [eight English prompts](https://github.com/Tigy-AI/voice-agent-templates/tree/main/en) for reception, scheduling, sales, support, and more. Each includes a persona, a seven-step call flow, and a sample conversation.
 
-| Language | Browse prompts | Start with reception |
-| --- | --- | --- |
-| English | [All English prompts](https://github.com/Tigy-AI/voice-agent-templates/tree/main/en) | [Maya · Front desk](https://github.com/Tigy-AI/voice-agent-templates/blob/main/en/receptionist.txt) |
-| Português do Brasil | [Todos os prompts em português](https://github.com/Tigy-AI/voice-agent-templates/tree/main/pt-BR) | [Clara · Recepção](https://github.com/Tigy-AI/voice-agent-templates/blob/main/pt-BR/recepcao.txt) |
+Try [Maya, the virtual receptionist](https://github.com/Tigy-AI/voice-agent-templates/blob/main/en/receptionist.txt). Replace the bracketed fields with your business details, paste the prompt into your agent’s instructions, and ask Maya how to reach your billing team.
 
 ### Try an appointment change
 
@@ -40,7 +39,3 @@ To build an agent like this, connect your scheduling API and tell the agent when
 | [Connect your tools](https://tigyai.com/docs/getting-started/add-tools-and-knowledge-base) | Give the agent access to available slots and your rescheduling policy. |
 | [Connect a phone number](https://tigyai.com/docs/getting-started/connect-telephony) | Route incoming calls to the agent through your telephony provider. |
 | [Send call data with webhooks](https://tigyai.com/docs/getting-started/send-call-data-with-webhooks) | Use the call outcome to create a follow-up task in your CRM. |
-
----
-
-**Prefere começar em português?** [Crie seu primeiro agente de voz](https://tigyai.com/docs/pt/getting-started/first-agent) e teste uma ligação no navegador antes de conectar seu número.
